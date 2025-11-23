@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Vocabulary Game - End</title>
+</head>
+<body>
+  <div class="container end">
+    <h1>Game Over</h1>
+    <p>Your final score is: <span id="finalScore"></span> / 100</p>
+    <a href="index.html" class="btn">Play Again</a>
+  </div>
+
+  <script>
+    document.getElementById("finalScore").textContent = localStorage.getItem('lastScore');
+  </script>
+</body>
+</html>
